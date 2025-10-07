@@ -1,0 +1,26 @@
+{
+  "name": "online",
+  "version": "1.0.0",
+  "description": "Servidor e assets para um jogo de damas online em tempo real",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "damas",
+    "socket.io",
+    "express",
+    "multiplayer"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
